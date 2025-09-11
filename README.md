@@ -1,40 +1,38 @@
 <div align="center">
   <a href="https://github.com/your-username">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=3393FF&center=true&vCenter=true&width=500&lines=Hello+World!+👋;I'm+[Your+Name];A+Passionate+Developer;Always+Learning+New+Things" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=3393FF&center=true&vCenter=true&width=500&lines=Hello+World!+👋;I'm+Annirudh Pratap;A+Passionate+Developer;Always+Learning+New+Things" alt="Typing SVG" />
   </a>
 </div>
 
 <br>
 
 <p align="center">
-  A passionate Full-Stack Developer and tech enthusiast based in [Your City, Country]. I love building things for the web and exploring new technologies.
+  A passionate Full-Stack Developer and tech enthusiast based in Gandhinagar,Gujarat. I love building things for the web and exploring new technologies.
 </p>
 
-- 🔭 I’m currently working on **a cool project involving [Tech Stack, e.g., Next.js and AI]**.
-- 🌱 I’m currently learning **[A New Technology, e.g., Go or Rust]**.
-- 👯 I’m looking to collaborate on **Open Source projects related to web development**.
-- 🤔 I’m looking for help with **[A topic you want to learn more about]**.
-- 💬 Ask me about anything related to **React, Node.js, and JavaScript**.
-- 📫 How to reach me: **[your.email@example.com]**
-- 😄 Pronouns: **He/Him** or **She/Her** etc.
-- ⚡ Fun fact: **I can solve a Rubik's cube in under a minute!**
+- 🔭 I’m currently working on **NextStep Application (MERN + AI)** and **The Enchanted Library (Python OOP + Design Patterns)**.  
+- 🌱 I’m currently learning **Advanced JavaScript, System Design, and Algorithms (CLRS)**.  
+- 👯 I’m looking to collaborate on **Open Source projects in Web Development and AI-driven platforms**.  
+- 🤔 I’m looking for help with **optimizing backend architectures and mastering advanced React concepts**.  
+- 💬 Ask me about anything related to **React, Node.js, Express, MongoDB, Java, and Design Patterns**.  
+- 📫 How to reach me: **Annipratap221@gmail.com**  
+- 😄 Pronouns: **He/Him**  
+- ⚡ Fun fact: **I love breaking down complex problems into simple solutions — and I can binge-learn frameworks like crazy! 🚀**  
+
 
 <br>
 
 <h2 align="center">🤝 Let's Connect!</h2>
 <p align="center">
-  <a href="https://www.linkedin.com/in/[your-linkedin-username]" target="_blank">
+  <a href="www.linkedin.com/in/annirudh-pratap-b72593298" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://twitter.com/[your-twitter-username]" target="_blank">
+  <a href="https://twitter.com/[Annirudh-Pratap]" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
   </a>
-  <a href="mailto:[your.email@example.com]">
+  <a href="mailto:[Annipratap221@gmail.com]">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://[your-portfolio-website.com]">
-    <img src="https://img.shields.io/badge/Portfolio-3393FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
+
 </p>
 
 <br>
