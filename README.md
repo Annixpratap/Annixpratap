@@ -78,3 +78,30 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=3393FF&height=120&section=footer"/>
 </p>
+
+## 🚀 Featured Projects
+
+### NextStep — Career & Opportunity Platform  
+<div align="center">  
+  <img src="assets/nextstep-preview.png" alt="NextStep Preview" width="600"/>  
+</div>
+
+**Impact**: Improved matching accuracy, helped users discover jobs/education/health services tailored to their profile.  
+**Features**: Authentication, personalized recommendation, favorites, notifications.  
+**Tech Stack**: React, Node.js, Express, MongoDB, JWT  
+
+[Source Code](link_to_repo) | [Live Demo](if_any)  
+
+---
+
+### Virtual Assistant — AI-Powered Helper  
+<div align="center">  
+  <img src="assets/virtual-assistant-preview.png" alt="Virtual Assistant Preview" width="600"/>  
+</div>
+
+**Impact**: Reduced manual effort, integrated voice commands, more interactive.  
+**Features**: NLP, speech-to-text, reminders, smart query handling.  
+**Tech Stack**: Python, Rasa, Hugging Face, etc.  
+
+[Source Code](link_to_repo)  
+
