@@ -90,14 +90,12 @@
 **Features**: Authentication, personalized recommendation, favorites, notifications.  
 **Tech Stack**: React, Node.js, Express, MongoDB, JWT  
 
-[Source Code](https://github.com/Annixpratap/NextStep) | [Live Demo]((https://next-step-theta.vercel.app/))  
+[Source Code](https://github.com/Annixpratap/NextStep) | [Live Demo](https://next-step-theta.vercel.app/)  
 
 ---
 
 ### Virtual Assistant — AI-Powered Helper  
-<div align="center">  
-  <img src="assets/virtual-assistant-preview.png" alt="Virtual Assistant Preview" width="600"/>  
-</div>
+
 
 **Impact**: Reduced manual effort, integrated voice commands, and more interactive.  
 **Features**: NLP, speech-to-text, reminders, smart query handling.  
