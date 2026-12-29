@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Annirudh Pratap. AI engineer, developer and product person." width="100%">
+<img src="assets/header.svg" alt="Annirudh Pratap. AI engineer and product builder." width="100%">
 
 I turn slow, repetitive work into software people use. I start with whoever has the problem, decide what to build, build it, and check that it holds up.
 
