@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Annirudh Pratap. AI engineer and product builder." width="100%">
+<a href="https://portfolio-website-ecru-phi.vercel.app"><img src="assets/banner.svg" alt="Annirudh Pratap. AI engineer and product builder." width="100%"></a>
 
 I turn slow, repetitive work into software people use. I start with whoever has the problem, decide what to build, build it, and check that it holds up.
 
@@ -8,6 +8,7 @@ I turn slow, repetitive work into software people use. I start with whoever has 
 - **Based in:** Ahmedabad, India
 
 <p>
+  <a href="https://portfolio-website-ecru-phi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5ee6a8?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/annirudh-pratap-b72593298"><img src="https://img.shields.io/badge/LinkedIn-0a0c0b?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:annipratap221@gmail.com"><img src="https://img.shields.io/badge/Email-0a0c0b?style=for-the-badge" alt="Email"></a>
   <a href="https://twitter.com/Annixpratap"><img src="https://img.shields.io/badge/Twitter-0a0c0b?style=for-the-badge" alt="Twitter"></a>
