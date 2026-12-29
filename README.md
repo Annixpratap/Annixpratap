@@ -42,7 +42,7 @@ I designed, built and deployed both.
 ## More projects
 
 - **[AI Call Agent](https://github.com/Annixpratap/call-agent):** handles phone calls, streams the transcript live, then sums up how it went. Built with Node.js, Twilio, Socket.IO and Gemini.
-- **[NextStep](https://github.com/Annixpratap/NextStep):** jobs, courses, healthcare and government schemes for people new to a city. [Live site](https://next-step-theta.vercel.app)
+- **[NextStep](https://github.com/Annixpratap/NextStep):** a dated moving checklist and a checker for 18 government schemes, for people moving to a new city. [Live site](https://next-step-theta.vercel.app)
 - **[Notekeeper](https://github.com/Annixpratap/Notekeeper):** notes built from blocks, with full-text search and sharing. [Live site](https://notekeeper-1-x6wo.onrender.com)
 - **[Virtual Assistant](https://github.com/Annixpratap/Virtual-assistant-Mern):** everyday commands by voice, with an assistant each user can customise.
 
