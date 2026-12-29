@@ -14,9 +14,9 @@ I turn slow, repetitive work into software people use. I start with whoever has 
   <a href="https://twitter.com/Annixpratap"><img src="https://img.shields.io/badge/Twitter-0a0c0b?style=for-the-badge" alt="Twitter"></a>
 </p>
 
-## Two products, live now
+## Three products, live now
 
-I designed, built and deployed both.
+I designed, built and deployed them.
 
 <table>
   <tr>
@@ -35,14 +35,24 @@ I designed, built and deployed both.
       <p><a href="https://regulars-j3m5.onrender.com"><b>Open Regulars</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://next-step-theta.vercel.app"><img src="assets/nextstep.png" alt="NextStep home page"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>NextStep</h3>
+      <p>For people moving to a new city in India. It gives them a dated checklist for the move, and shows which of 18 government schemes may fit them and why. Works in English and six Indian languages, with no sign-up.</p>
+      <p><sub>React, Vite, Tailwind CSS, Vitest</sub></p>
+      <p><a href="https://next-step-theta.vercel.app"><b>Open NextStep</b></a> &nbsp; <a href="https://github.com/Annixpratap/NextStep">Code</a></p>
+    </td>
+  </tr>
 </table>
 
-<sub>Both run on small servers, so the first visit can take up to a minute to load.</sub>
+<sub>Linkus and Regulars run on small servers, so the first visit can take up to a minute to load. NextStep began as a college project with two teammates, and this version is my rebuild.</sub>
 
 ## More projects
 
 - **[AI Call Agent](https://github.com/Annixpratap/call-agent):** handles phone calls, streams the transcript live, then sums up how it went. Built with Node.js, Twilio, Socket.IO and Gemini.
-- **[NextStep](https://github.com/Annixpratap/NextStep):** a dated moving checklist and a checker for 18 government schemes, for people moving to a new city. [Live site](https://next-step-theta.vercel.app)
 - **[Notekeeper](https://github.com/Annixpratap/Notekeeper):** notes built from blocks, with full-text search and sharing. [Live site](https://notekeeper-1-x6wo.onrender.com)
 - **[Virtual Assistant](https://github.com/Annixpratap/Virtual-assistant-Mern):** everyday commands by voice, with an assistant each user can customise.
 
